@@ -28,46 +28,46 @@ The Ailunce HD1 is a versatile digital radio that allows easy communication with
 | Andorra                        |           22 |           16 |           38 |
 | Anguilla                       |            1 |            2 |            3 |
 | Antigua and Barbuda            |            1 |            1 |            2 |
-| Argentina Republic             |          906 |         1634 |         2540 |
+| Argentina Republic             |          911 |         1630 |         2541 |
 | Armenia                        |            1 |            6 |            7 |
 | Aruba                          |            8 |           12 |           20 |
 | Ascension Island               |            0 |            1 |            1 |
-| Australia                      |          933 |         4082 |         5015 |
-| Austria                        |          977 |         1729 |         2706 |
+| Australia                      |          933 |         4083 |         5016 |
+| Austria                        |          977 |         1730 |         2707 |
 | Azerbaijan                     |            2 |            5 |            7 |
 | Bahamas                        |            2 |           10 |           12 |
 | Bahrain                        |           11 |           30 |           41 |
 | Bangladesh                     |           38 |          136 |          174 |
 | Barbados                       |            6 |           24 |           30 |
 | Belarus                        |           89 |          147 |          236 |
-| Belgium                        |          845 |         1194 |         2039 |
+| Belgium                        |          846 |         1194 |         2040 |
 | Belize                         |            0 |           20 |           20 |
 | Bermuda                        |            4 |            3 |            7 |
 | Bolivia                        |            3 |            0 |            3 |
 | Bonaire                        |            2 |            8 |           10 |
 | Bosnia and Hercegovina         |          289 |          313 |          602 |
 | Botswana                       |            0 |            1 |            1 |
-| Brazil                         |         2447 |         4843 |         7290 |
+| Brazil                         |         2462 |         4832 |         7294 |
 | British Virgin Islands         |            0 |            4 |            4 |
 | Brunei Darussalam              |            1 |            4 |            5 |
-| Bulgaria                       |          303 |          565 |          868 |
+| Bulgaria                       |          303 |          566 |          869 |
 | Burkina Faso                   |            1 |            1 |            2 |
 | Cameroon                       |            2 |            0 |            2 |
-| Canada                         |         2814 |         3729 |         6543 |
+| Canada                         |         2817 |         3729 |         6546 |
 | Cape Verde                     |            2 |            3 |            5 |
 | Cayman Islands                 |            2 |            5 |            7 |
 | Central African Republic       |            0 |            2 |            2 |
 | Chad                           |            0 |            1 |            1 |
-| Chile                          |          817 |         2909 |         3726 |
-| China                          |         4887 |        11846 |        16733 |
-| Colombia                       |          277 |          625 |          902 |
+| Chile                          |          818 |         2908 |         3726 |
+| China                          |         4905 |        11838 |        16743 |
+| Colombia                       |          278 |          623 |          901 |
 | Cook Islands                   |            0 |            1 |            1 |
 | Corsica                        |           12 |           15 |           27 |
 | Costa Rica                     |          123 |          133 |          256 |
 | Croatia                        |          367 |          376 |          743 |
 | Cuba                           |           21 |          102 |          123 |
 | Curacao                        |            9 |           19 |           28 |
-| Cyprus                         |           57 |           54 |          111 |
+| Cyprus                         |           57 |           55 |          112 |
 | Czech Republic                 |          539 |          485 |         1024 |
 | Denmark                        |          267 |         1529 |         1796 |
 | Djibouti                       |            0 |            1 |            1 |
@@ -80,14 +80,14 @@ The Ailunce HD1 is a versatile digital radio that allows easy communication with
 | Estonia                        |           95 |           73 |          168 |
 | Falkland Islands               |            3 |            0 |            3 |
 | Faroe Islands                  |            2 |            4 |            6 |
-| Finland                        |          804 |          834 |         1638 |
-| France                         |         1654 |         1919 |         3573 |
+| Finland                        |          805 |          833 |         1638 |
+| France                         |         1655 |         1920 |         3575 |
 | French Guiana                  |            1 |            2 |            3 |
 | Georgia                        |            7 |           23 |           30 |
-| Germany                        |         9487 |         9004 |        18491 |
+| Germany                        |         9498 |         9003 |        18501 |
 | Ghana                          |            3 |            3 |            6 |
 | Gibraltar                      |            5 |            5 |           10 |
-| Greece                         |          784 |         1706 |         2490 |
+| Greece                         |          787 |         1704 |         2491 |
 | Greenland                      |            4 |            1 |            5 |
 | Grenada                        |            1 |            6 |            7 |
 | Guadeloupe                     |            1 |           12 |           13 |
@@ -98,23 +98,23 @@ The Ailunce HD1 is a versatile digital radio that allows easy communication with
 | Haiti                          |            5 |           25 |           30 |
 | Honduras                       |            5 |           30 |           35 |
 | Hong Kong                      |          115 |          270 |          385 |
-| Hungary                        |          523 |          383 |          906 |
+| Hungary                        |          524 |          382 |          906 |
 | Iceland                        |           23 |           19 |           42 |
-| India                          |          312 |         1073 |         1385 |
-| Indonesia                      |          637 |         1432 |         2069 |
+| India                          |          316 |         1069 |         1385 |
+| Indonesia                      |          641 |         1429 |         2070 |
 | Iran                           |            1 |            4 |            5 |
 | Iraq                           |            0 |            7 |            7 |
 | Ireland                        |          148 |          306 |          454 |
-| Israel                         |          123 |          344 |          467 |
-| Italy                          |         6896 |         6352 |        13248 |
+| Israel                         |          123 |          345 |          468 |
+| Italy                          |         6905 |         6348 |        13253 |
 | Ivory Coast                    |            0 |            7 |            7 |
 | Jamaica                        |           10 |            7 |           17 |
-| Japan                          |          305 |         2941 |         3246 |
+| Japan                          |          308 |         2941 |         3249 |
 | Jordan                         |            1 |            6 |            7 |
-| Kazakhstan                     |           89 |          119 |          208 |
+| Kazakhstan                     |           90 |          118 |          208 |
 | Kenya                          |            1 |            6 |            7 |
 | Kiribati                       |            0 |            1 |            1 |
-| Korea Republic of              |          621 |         1902 |         2523 |
+| Korea Republic of              |          624 |         1901 |         2525 |
 | Kosovo                         |            0 |            2 |            2 |
 | Kuwait                         |           13 |           40 |           53 |
 | Kyrgyzstan                     |            3 |            2 |            5 |
@@ -130,7 +130,7 @@ The Ailunce HD1 is a versatile digital radio that allows easy communication with
 | Macedonia                      |          115 |           31 |          146 |
 | Madagascar                     |            0 |            3 |            3 |
 | Malawi                         |            0 |            1 |            1 |
-| Malaysia                       |          248 |          985 |         1233 |
+| Malaysia                       |          249 |          984 |         1233 |
 | Maldives                       |            0 |            5 |            5 |
 | Malta                          |           42 |           40 |           82 |
 | Martinique                     |            5 |           11 |           16 |
@@ -148,69 +148,69 @@ The Ailunce HD1 is a versatile digital radio that allows easy communication with
 | México                         |            0 |            1 |            1 |
 | Namibia                        |            1 |           10 |           11 |
 | Nepal                          |            1 |            5 |            6 |
-| Netherlands                    |         1651 |         1844 |         3495 |
+| Netherlands                    |         1653 |         1843 |         3496 |
 | New Caledonia                  |            1 |            9 |           10 |
-| New Zealand                    |          255 |         1215 |         1470 |
+| New Zealand                    |          258 |         1213 |         1471 |
 | Nicaragua                      |            1 |           20 |           21 |
 | Nigeria                        |            0 |            3 |            3 |
-| Norway                         |          749 |          756 |         1505 |
+| Norway                         |          750 |          755 |         1505 |
 | Oman                           |           22 |          148 |          170 |
 | Pakistan                       |           15 |           28 |           43 |
 | Palau                          |            1 |            1 |            2 |
-| Panama                         |           61 |          346 |          407 |
+| Panama                         |           62 |          345 |          407 |
 | Papua New Guinea               |            0 |            7 |            7 |
 | Paraguay                       |           17 |           38 |           55 |
 | Peru                           |           40 |          123 |          163 |
-| Philippines                    |          249 |         1893 |         2142 |
-| Poland                         |         3442 |         2323 |         5765 |
-| Portugal                       |         1037 |          719 |         1756 |
-| Puerto Rico                    |          194 |          662 |          856 |
+| Philippines                    |          250 |         1893 |         2143 |
+| Poland                         |         3447 |         2323 |         5770 |
+| Portugal                       |         1039 |          721 |         1760 |
+| Puerto Rico                    |          195 |          661 |          856 |
 | Qatar                          |            4 |           18 |           22 |
-| Reunion                        |           21 |           57 |           78 |
-| Romania                        |          582 |          711 |         1293 |
-| Russia                         |         2253 |         1425 |         3678 |
+| Reunion                        |           22 |           56 |           78 |
+| Romania                        |          584 |          709 |         1293 |
+| Russia                         |         2260 |         1418 |         3678 |
 | Samoa                          |            0 |            1 |            1 |
 | San Marino                     |           19 |           13 |           32 |
 | Saudi Arabia                   |           11 |           25 |           36 |
 | Senegal                        |            0 |            1 |            1 |
-| Serbia                         |          522 |          347 |          869 |
+| Serbia                         |          524 |          345 |          869 |
 | Seychelles                     |            0 |            1 |            1 |
 | Singapore                      |           19 |           62 |           81 |
-| Slovakia                       |          185 |          158 |          343 |
+| Slovakia                       |          186 |          157 |          343 |
 | Slovenia                       |          691 |          402 |         1093 |
-| South Africa                   |          223 |          635 |          858 |
-| Spain                          |         6453 |         4189 |        10642 |
+| South Africa                   |          223 |          636 |          859 |
+| Spain                          |         6461 |         4183 |        10644 |
 | Sri Lanka                      |            4 |           39 |           43 |
 | St. Kitts and Nevis            |            3 |            7 |           10 |
-| St. Lucia                      |            5 |           10 |           15 |
+| St. Lucia                      |            5 |           11 |           16 |
 | St. Vincent and the Grenadines |            2 |           11 |           13 |
 | Sudan                          |            0 |            1 |            1 |
 | Suriname                       |            1 |            1 |            2 |
 | Swasiland                      |            0 |            2 |            2 |
-| Sweden                         |         1002 |         1606 |         2608 |
-| Switzerland                    |         1013 |         1145 |         2158 |
+| Sweden                         |         1003 |         1606 |         2609 |
+| Switzerland                    |         1014 |         1145 |         2159 |
 | Taiwan                         |          163 |          551 |          714 |
 | Tanzania                       |            0 |            2 |            2 |
-| Thailand                       |          385 |         1969 |         2354 |
+| Thailand                       |          389 |         1970 |         2359 |
 | Togo                           |            0 |            1 |            1 |
 | Tonga                          |            0 |            1 |            1 |
 | Trinidad and Tobago            |           30 |          106 |          136 |
-| Turkiye                        |         3256 |         5481 |         8737 |
+| Turkiye                        |         3264 |         5481 |         8745 |
 | Türkiye                        |            8 |            8 |           16 |
 | U.S. Virgin Islands            |           10 |           60 |           70 |
 | Ukraine                        |          528 |          461 |          989 |
 | United Arab Emirates           |           22 |           89 |          111 |
-| United Kingdom                 |         6088 |        13201 |        19289 |
-| United States                  |        15009 |            0 |        15009 |
-| Uruguay                        |          150 |          337 |          487 |
+| United Kingdom                 |         6106 |        13185 |        19291 |
+| United States                  |        14928 |            0 |        14928 |
+| Uruguay                        |          151 |          336 |          487 |
 | Uzbekistan                     |            9 |            8 |           17 |
 | Vanuatu                        |            0 |            2 |            2 |
-| Venezuela                      |          276 |          466 |          742 |
+| Venezuela                      |          278 |          465 |          743 |
 | Vietnam                        |            2 |            7 |            9 |
 | Yemen                          |            0 |            1 |            1 |
 | Zambia                         |            1 |            2 |            3 |
 | Zimbabwe                       |            0 |            3 |            3 |
-| Totals                         |        87775 |       112225 |       200000 |
+| Totals                         |        87852 |       112148 |       200000 |
 
 
 ## Usage
