@@ -22,17 +22,17 @@ The Ailunce HD1 is a versatile digital radio that allows easy communication with
 |:---------|:--------------:|-----------------:|--------------:|
 | Aaland Islands                 |            1 |            1 |            2 |
 | Aland Islands                  |            1 |            0 |            1 |
-| Albania                        |            2 |            0 |            2 |
+| Albania                        |            2 |            1 |            3 |
 | Algeria                        |            0 |           12 |           12 |
 | American Samoa                 |            0 |            1 |            1 |
 | Andorra                        |           22 |           16 |           38 |
 | Anguilla                       |            1 |            2 |            3 |
 | Antigua and Barbuda            |            1 |            1 |            2 |
-| Argentina Republic             |          978 |         1602 |         2580 |
+| Argentina Republic             |          978 |         1604 |         2582 |
 | Armenia                        |            1 |            6 |            7 |
 | Aruba                          |            8 |           12 |           20 |
 | Ascension Island               |            0 |            1 |            1 |
-| Australia                      |          992 |         4046 |         5038 |
+| Australia                      |          994 |         4044 |         5038 |
 | Austria                        |         1000 |         1713 |         2713 |
 | Azerbaijan                     |            2 |            5 |            7 |
 | Bahamas                        |            2 |           10 |           12 |
@@ -45,31 +45,31 @@ The Ailunce HD1 is a versatile digital radio that allows easy communication with
 | Bermuda                        |            4 |            3 |            7 |
 | Bolivia                        |            2 |            0 |            2 |
 | Bonaire                        |            2 |            8 |           10 |
-| Bosnia and Hercegovina         |          298 |          310 |          608 |
+| Bosnia and Hercegovina         |          299 |          309 |          608 |
 | Botswana                       |            0 |            1 |            1 |
-| Brazil                         |         2587 |         4751 |         7338 |
+| Brazil                         |         2592 |         4748 |         7340 |
 | British Virgin Islands         |            0 |            4 |            4 |
 | Brunei Darussalam              |            1 |            4 |            5 |
 | Bulgaria                       |          314 |          563 |          877 |
 | Burkina Faso                   |            1 |            1 |            2 |
 | Cameroon                       |            2 |            0 |            2 |
-| Canada                         |         2929 |         3694 |         6623 |
+| Canada                         |         2936 |         3690 |         6626 |
 | Cape Verde                     |            2 |            3 |            5 |
 | Cayman Islands                 |            2 |            5 |            7 |
 | Central African Republic       |            0 |            2 |            2 |
 | Chad                           |            0 |            1 |            1 |
-| Chile                          |          870 |         2888 |         3758 |
-| China                          |         5276 |        11595 |        16871 |
-| Colombia                       |          295 |          625 |          920 |
+| Chile                          |          872 |         2887 |         3759 |
+| China                          |         5293 |        11583 |        16876 |
+| Colombia                       |          296 |          626 |          922 |
 | Cook Islands                   |            0 |            1 |            1 |
 | Corsica                        |           12 |           15 |           27 |
-| Costa Rica                     |          125 |          134 |          259 |
+| Costa Rica                     |          125 |          135 |          260 |
 | Croatia                        |          376 |          375 |          751 |
 | Cuba                           |           22 |          101 |          123 |
 | Curacao                        |            9 |           19 |           28 |
 | Cyprus                         |           59 |           55 |          114 |
 | Czech Republic                 |          547 |          483 |         1030 |
-| Denmark                        |          276 |         1524 |         1800 |
+| Denmark                        |          276 |         1525 |         1801 |
 | Djibouti                       |            0 |            1 |            1 |
 | Dominica                       |            6 |           26 |           32 |
 | Dominican Republic             |           32 |          311 |          343 |
@@ -80,14 +80,14 @@ The Ailunce HD1 is a versatile digital radio that allows easy communication with
 | Estonia                        |          100 |           70 |          170 |
 | Falkland Islands               |            3 |            0 |            3 |
 | Faroe Islands                  |            2 |            4 |            6 |
-| Finland                        |          822 |          826 |         1648 |
-| France                         |         1694 |         1902 |         3596 |
+| Finland                        |          823 |          826 |         1649 |
+| France                         |         1696 |         1901 |         3597 |
 | French Guiana                  |            1 |            2 |            3 |
 | Georgia                        |            7 |           23 |           30 |
-| Germany                        |         9651 |         8920 |        18571 |
+| Germany                        |         9664 |         8910 |        18574 |
 | Ghana                          |            3 |            3 |            6 |
 | Gibraltar                      |            5 |            5 |           10 |
-| Greece                         |          808 |         1700 |         2508 |
+| Greece                         |          809 |         1700 |         2509 |
 | Greenland                      |            4 |            1 |            5 |
 | Grenada                        |            1 |            6 |            7 |
 | Guadeloupe                     |            1 |           12 |           13 |
@@ -100,21 +100,21 @@ The Ailunce HD1 is a versatile digital radio that allows easy communication with
 | Hong Kong                      |          125 |          263 |          388 |
 | Hungary                        |          530 |          376 |          906 |
 | Iceland                        |           26 |           17 |           43 |
-| India                          |          337 |         1054 |         1391 |
-| Indonesia                      |          691 |         1424 |         2115 |
+| India                          |          338 |         1053 |         1391 |
+| Indonesia                      |          693 |         1424 |         2117 |
 | Iran                           |            3 |            3 |            6 |
 | Iraq                           |            1 |            6 |            7 |
 | Ireland                        |          152 |          305 |          457 |
-| Israel                         |          129 |          343 |          472 |
-| Italy                          |         7023 |         6317 |        13340 |
+| Israel                         |          131 |          341 |          472 |
+| Italy                          |         7031 |         6317 |        13348 |
 | Ivory Coast                    |            0 |            7 |            7 |
 | Jamaica                        |           10 |            7 |           17 |
-| Japan                          |          342 |         2935 |         3277 |
+| Japan                          |          342 |         2939 |         3281 |
 | Jordan                         |            1 |            6 |            7 |
 | Kazakhstan                     |           94 |          117 |          211 |
 | Kenya                          |            1 |            7 |            8 |
 | Kiribati                       |            0 |            1 |            1 |
-| Korea Republic of              |          684 |         1863 |         2547 |
+| Korea Republic of              |          687 |         1860 |         2547 |
 | Kosovo                         |            0 |            2 |            2 |
 | Kuwait                         |           13 |           40 |           53 |
 | Kyrgyzstan                     |            3 |            2 |            5 |
@@ -125,18 +125,18 @@ The Ailunce HD1 is a versatile digital radio that allows easy communication with
 | Liberia                        |            0 |            2 |            2 |
 | Liechtenstein                  |            6 |            9 |           15 |
 | Lithuania                      |          116 |           64 |          180 |
-| Luxemburg                      |          124 |          135 |          259 |
+| Luxemburg                      |          124 |          136 |          260 |
 | Macao                          |            2 |            1 |            3 |
 | Macedonia                      |          117 |           32 |          149 |
 | Madagascar                     |            0 |            3 |            3 |
 | Malawi                         |            0 |            1 |            1 |
-| Malaysia                       |          277 |          973 |         1250 |
+| Malaysia                       |          282 |          970 |         1252 |
 | Maldives                       |            0 |            5 |            5 |
 | Malta                          |           42 |           40 |           82 |
 | Martinique                     |            5 |           11 |           16 |
 | Mauretania                     |            0 |            1 |            1 |
 | Mauritius                      |            2 |            6 |            8 |
-| Mexico                         |          366 |          651 |         1017 |
+| Mexico                         |          366 |          652 |         1018 |
 | Micronesia                     |            0 |            4 |            4 |
 | Moldova                        |           35 |           26 |           61 |
 | Monaco                         |            2 |            3 |            5 |
@@ -148,27 +148,27 @@ The Ailunce HD1 is a versatile digital radio that allows easy communication with
 | México                         |            0 |            1 |            1 |
 | Namibia                        |            2 |            9 |           11 |
 | Nepal                          |            1 |            5 |            6 |
-| Netherlands                    |         1692 |         1833 |         3525 |
+| Netherlands                    |         1698 |         1830 |         3528 |
 | New Caledonia                  |            1 |            9 |           10 |
-| New Zealand                    |          285 |         1196 |         1481 |
+| New Zealand                    |          285 |         1197 |         1482 |
 | Nicaragua                      |            2 |           19 |           21 |
 | Nigeria                        |            0 |            3 |            3 |
 | Norway                         |          761 |          753 |         1514 |
 | Oman                           |           22 |          147 |          169 |
 | Pakistan                       |           16 |           28 |           44 |
 | Palau                          |            1 |            1 |            2 |
-| Panama                         |           67 |          342 |          409 |
+| Panama                         |           68 |          341 |          409 |
 | Papua New Guinea               |            0 |            7 |            7 |
 | Paraguay                       |           17 |           37 |           54 |
-| Peru                           |           41 |          122 |          163 |
+| Peru                           |           42 |          121 |          163 |
 | Philippines                    |          262 |         1890 |         2152 |
-| Poland                         |         3528 |         2299 |         5827 |
-| Portugal                       |         1085 |          697 |         1782 |
-| Puerto Rico                    |          208 |          651 |          859 |
+| Poland                         |         3532 |         2298 |         5830 |
+| Portugal                       |         1086 |          697 |         1783 |
+| Puerto Rico                    |          210 |          649 |          859 |
 | Qatar                          |            4 |           18 |           22 |
 | Reunion                        |           22 |           56 |           78 |
-| Romania                        |          599 |          716 |         1315 |
-| Russia                         |         2336 |         1412 |         3748 |
+| Romania                        |          599 |          717 |         1316 |
+| Russia                         |         2338 |         1414 |         3752 |
 | Samoa                          |            0 |            1 |            1 |
 | San Marino                     |           19 |           13 |           32 |
 | Saudi Arabia                   |           11 |           26 |           37 |
@@ -179,7 +179,7 @@ The Ailunce HD1 is a versatile digital radio that allows easy communication with
 | Slovakia                       |          194 |          154 |          348 |
 | Slovenia                       |          701 |          400 |         1101 |
 | South Africa                   |          238 |          628 |          866 |
-| Spain                          |         6555 |         4146 |        10701 |
+| Spain                          |         6560 |         4144 |        10704 |
 | Sri Lanka                      |            4 |           39 |           43 |
 | St. Kitts and Nevis            |            3 |            8 |           11 |
 | St. Lucia                      |            6 |           11 |           17 |
@@ -187,21 +187,21 @@ The Ailunce HD1 is a versatile digital radio that allows easy communication with
 | Sudan                          |            0 |            1 |            1 |
 | Suriname                       |            1 |            1 |            2 |
 | Swasiland                      |            0 |            2 |            2 |
-| Sweden                         |         1020 |         1600 |         2620 |
+| Sweden                         |         1021 |         1600 |         2621 |
 | Switzerland                    |         1028 |         1136 |         2164 |
-| Taiwan                         |          175 |          543 |          718 |
+| Taiwan                         |          174 |          545 |          719 |
 | Tanzania                       |            0 |            2 |            2 |
-| Thailand                       |          423 |         1958 |         2381 |
+| Thailand                       |          425 |         1956 |         2381 |
 | Togo                           |            0 |            1 |            1 |
 | Tonga                          |            0 |            1 |            1 |
 | Trinidad and Tobago            |           30 |          106 |          136 |
-| Turkiye                        |         3394 |         5477 |         8871 |
+| Turkiye                        |         3403 |         5478 |         8881 |
 | Türkiye                        |            8 |            8 |           16 |
 | U.S. Virgin Islands            |           11 |           59 |           70 |
 | Ukraine                        |          540 |          451 |          991 |
 | United Arab Emirates           |           24 |           87 |          111 |
-| United Kingdom                 |         6277 |        13123 |        19400 |
-| United States                  |        13560 |            0 |        13560 |
+| United Kingdom                 |         6284 |        13121 |        19405 |
+| United States                  |        13485 |            0 |        13485 |
 | Uruguay                        |          158 |          329 |          487 |
 | Uzbekistan                     |            9 |            8 |           17 |
 | Vanuatu                        |            0 |            2 |            2 |
@@ -210,7 +210,7 @@ The Ailunce HD1 is a versatile digital radio that allows easy communication with
 | Yemen                          |            0 |            1 |            1 |
 | Zambia                         |            1 |            2 |            3 |
 | Zimbabwe                       |            0 |            3 |            3 |
-| Totals                         |        88898 |       111102 |       200000 |
+| Totals                         |        88936 |       111064 |       200000 |
 
 
 ## Usage
